@@ -1,88 +1,27 @@
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Hey+👋+I'm+Saurabh+Tripathi;DevOps+Enthusiast+⚙️;MERN+Stack+Developer+🌐;Consistent+Learner+🔥&center=true&width=500&height=45">
-</p>
+# Hey 👋 I'm Saurabh Tripathi
 
-<h1 align="center">Hey 👋 I'm Saurabh Tripathi</h1>
-<h3 align="center">⚙️ DevOps Enthusiast | 🌐 MERN Stack Developer | 💻 Problem Solver</h3>
-
----
+📊 Aspiring Data Analyst | 🐍 Python & SQL | 🌐 MERN Stack Developer
 
 ## 🚀 About Me
+- B.Tech IT student (2027) at Goel Institute of Technology and Management, Lucknow
+- Building skills in data analysis: Python, SQL, Excel and Power BI
+- Built full-stack apps with the MERN stack (MongoDB, Express, React, Node.js)
+- Finalist at HackWithUttarPradesh 2025 and the National Entrepreneurship Challenge 2025 (IIT Bombay)
 
-- 💻 Skilled in HTML, CSS, JavaScript, Python & OOPs  
-- 🌐 Learning and building with MERN Stack (MongoDB, Express, React, Node.js)  
-- ⚙️ Exploring DevOps tools and practices  
-- 🚀 Passionate about building scalable and real-world applications  
-- 📈 Consistently improving problem-solving skills  
-
-🎯 **Goal:** Become a skilled DevOps Engineer / Full Stack Developer  
-
----
+🎯 Goal: Data Analyst Internship
 
 ## 🛠️ Tech Stack
+- **Languages:** Python, SQL, JavaScript
+- **Data & Visualization:** Pandas, NumPy, Matplotlib, Excel, Power BI
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, Jupyter Notebook, Linux
 
-### 💻 Programming & Core
-- JavaScript  
-- Python  
-- OOPs  
-
-### 🌐 Frontend
-- HTML  
-- CSS  
-- JavaScript  
-
-### ⚙️ Backend (Learning)
-- Node.js  
-- Express.js  
-
-### 🗄️ Database (Learning)
-- MongoDB  
-
----
-
-## ⚙️ DevOps & Cloud Skills
-
-- Version Control: Git, GitHub  
-- Operating System: Linux  
-
-- Containerization: Docker (Hands-on)  
-- Orchestration: Kubernetes (Learning)  
-
-- CI/CD: GitHub Actions, Jenkins (Basics)  
-
-- Cloud: AWS (EC2, S3 - Basics)  
-
-- Infrastructure as Code: Terraform (Basics)  
-
-- Monitoring & Logging: Prometheus, Grafana (Basics)  
-
----
-
-## 🚀 Projects
-
-- 🔹 To-Do App (HTML, CSS, JavaScript)  
-- 🔹 Apple Clone (Frontend UI Project)  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saurabhpandit545&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabhpandit545&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
+## 📁 Projects
+- 🔹 Amazon Clone: MERN stack e-commerce app
+- 🔹 Personal Portfolio Website
+- 🔹 Data Analysis Project: (add link here once built)
 
 ## 📬 Connect With Me
-
-- 💻 GitHub: https://github.com/saurabhpandit545  
-- 💼 LinkedIn: https://www.linkedin.com/in/saurabhtripathi45  
-
----
-
-## ⚡ Fun Fact
-
-🚀 I believe in consistency and learning by building real-world projects every day_special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- LinkedIn: https://www.linkedin.com/in/saurabhtripathi45
+- Email: saurabhtripathi767@gmail.com
 
